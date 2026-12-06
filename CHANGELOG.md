@@ -1,3 +1,9 @@
+## [4.0.27](https://github.com/adobe/mdast-util-gridtables/compare/v4.0.26...v4.0.27) (2026-12-06)
+
+### Bug Fixes
+
+* **deps:** update external fixes ([#260](https://github.com/adobe/mdast-util-gridtables/issues/260)) ([a7231fe](https://github.com/adobe/mdast-util-gridtables/commit/a7231fe4175d06b84337c5cfebf7e748da26ecfe))
+
 ## [4.0.26](https://github.com/adobe/mdast-util-gridtables/compare/v4.0.25...v4.0.26) (2026-11-28)
 
 ### Bug Fixes
